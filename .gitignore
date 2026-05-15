@@ -109,3 +109,6 @@ venv.bak/
 
 # JetBrains IDEs
 .idea/
+
+# App Specific
+tasks.json
